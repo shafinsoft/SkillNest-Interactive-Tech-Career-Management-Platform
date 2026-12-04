@@ -1,4 +1,4 @@
-# SkillNest – Career Workspace v3
+#SkillNest – Interactive Tech Career Management Platform
 
 <div align="center">
 
